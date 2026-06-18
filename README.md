@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @hypertext1
 - 💭 I’m interested in writing, calisthenics, and music.
-- 🌱 I'm currently learning about web Development and Java.
+- 🌱 I'm currently learning about networking, web Development, and Java.
