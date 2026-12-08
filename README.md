@@ -1,5 +1,17 @@
-- 👋 Hi, I’m @hypertext1
-- 💭 I’m interested in writing, calisthenics, and music.
-- 🌱 I'm currently learning about networking, web Development, and Java.
+I want to be the kind of developer who hears, "make a website", and understands that what the customer really wants is visibility leads. Take a lot at some of the projects that are helping me become that sort of developer.
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=hypertext1&rank_icon=github&show_icons=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=hypertext1&rank_icon=github&show_icons=true&theme=shadow_green)
+## Projects
+(click the dropdown)
+<details>Networking & IT Projects</details>
+<details>Frontend Development Projects</details>
+<details>Software Engineering Projects</details>
+
+## Languages & Tools
+
+
+## About Me
+
+
+Thanks for stopping by
+
+
