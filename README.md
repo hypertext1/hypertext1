@@ -1,7 +1,7 @@
 # Hi.👋
 
 
-<p>This is Dion speaking (well, writing). I want to be the kind of developer who hears, "make a website", and understands whether what the customer really wants is increased visibility or more reliable leads, or something else.</p>
+<p>This is Dion speaking (well, writing). I want to be the kind of developer who hears, "make a website", and understands whether what the customer really wants is increased visibility, more reliable leads, or something else.</p>
 
 <img src="https://github-stats-extended.vercel.app/api?username=hypertext1&rank_icon=github&custom_title=My%20GitHub%20Stats&show_icons=true&include_all_commits=true&theme=chartreuse-dark">
 
