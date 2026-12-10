@@ -2,8 +2,6 @@
 
 > This is Dion speaking (well, writing). I want to be the kind of developer who hears, "make a website", and understands whether what the customer really wants is increased visibility, more reliable leads, or something else.
 
-<br>
-
 ## Table of contents
 
 * [Languages & Tools](#stack)
@@ -19,7 +17,7 @@
 
 ## Projects
 
-Note: Click the dropdown (►) to expand the sections
+Note: Click the dropdown (►) to expand the sections.
 
 <details title="Click to expand">
     <summary size><strong>Networking & IT Projects</strong></summary>
