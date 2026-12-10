@@ -27,7 +27,7 @@ Note: Click the dropdown (►) to expand the sections
     <summary><strong>Software Engineering Projects</strong></summary>
 </details>
 
-## Languages & Tools {#stack}
+<h3 id="stack">Languages & Tools</h3>
 
 
 
