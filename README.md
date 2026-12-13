@@ -42,7 +42,7 @@ If you've made it this far here's a little treat: more text!
 
 * It became clear that besides driving, and exercising, I love... writing?
 * Oh, and music, can't forget music. 🔊
-* Finally, and most importantly, I have a blazing fast max typing speed of 107 words per minute over 60 seconds, something that was definitely worth the time. (It's not like you can type with your voice is it?)
+* Finally, and most importantly, I have a blazing fast max typing speed of 107 words per minute over 60 seconds, something that was definitely worth the time. (It's not like you can type with your voice right? Right?)
 
 <br>
 <p align="center">Thanks for stopping by.</p>
